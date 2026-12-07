@@ -1,0 +1,1144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#4A1220" />
+  <title>Nakshatra Jewellers • Chopda | Since 2013</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ivory: '#FAF6F0',
+            champagne: '#F4E6E2',
+            blossom: '#FCECEF',
+            burgundy: '#4A1220',
+            burgundyDark: '#330B15',
+            gold: '#B8893D',
+            goldLight: '#D9B26F'
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      background: linear-gradient(180deg, #FDF8F6 0%, #FAF3EF 45%, #F6EAE6 100%);
+      color: #2A181C;
+      -webkit-tap-highlight-color: transparent;
+      padding-bottom: 90px;
+      position: relative;
+      min-height: 100vh;
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    .card-shadow { box-shadow: 0 12px 30px -10px rgba(74, 18, 32, 0.12); }
+    .glass-header {
+      background: rgba(253, 248, 246, 0.90);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+    .glass-card {
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+    }
+    @keyframes floatPetal {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(8px) rotate(12deg); }
+    }
+    .petal-drift { animation: floatPetal 7s ease-in-out infinite; }
+    .petal-drift-slow { animation: floatPetal 10s ease-in-out infinite reverse; }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-burgundy selection:text-ivory overflow-x-hidden">
+
+  <!-- Decorative Fixed Cherry Blossom Tree & Falling Petals Background -->
+  <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden" aria-hidden="true">
+    <svg class="w-80 h-80 sm:w-96 sm:h-96 opacity-45 -top-6 -right-10 absolute" viewBox="0 0 360 360" fill="none">
+      <path d="M365 18C305 45 258 88 212 142C175 186 135 215 88 242" stroke="#6E3B3B" stroke-width="5" stroke-linecap="round"/>
+      <path d="M275 72C242 62 208 64 176 76" stroke="#6E3B3B" stroke-width="3" stroke-linecap="round"/>
+      <path d="M225 128C216 164 218 198 228 232" stroke="#6E3B3B" stroke-width="2.6" stroke-linecap="round"/>
+      <path d="M168 182C136 175 108 178 82 192" stroke="#6E3B3B" stroke-width="2.2" stroke-linecap="round"/>
+      <g fill="#F4B8C4">
+        <circle cx="275" cy="70" r="14"/><circle cx="288" cy="60" r="11"/><circle cx="264" cy="58" r="10"/><circle cx="282" cy="82" r="10"/>
+        <circle cx="215" cy="138" r="16"/><circle cx="230" cy="126" r="12"/><circle cx="202" cy="125" r="11"/><circle cx="222" cy="152" r="11"/>
+        <circle cx="176" cy="76" r="12"/><circle cx="164" cy="68" r="9"/><circle cx="184" cy="64" r="9"/>
+        <circle cx="228" cy="230" r="13"/><circle cx="240" cy="222" r="10"/><circle cx="218" cy="220" r="9"/>
+        <circle cx="92" cy="240" r="12"/><circle cx="80" cy="232" r="9"/><circle cx="102" cy="230" r="9"/>
+        <circle cx="84" cy="192" r="11"/><circle cx="72" cy="184" r="8"/>
+      </g>
+      <g fill="#FCE2E7">
+        <circle cx="275" cy="70" r="6"/><circle cx="215" cy="138" r="7"/><circle cx="176" cy="76" r="5"/><circle cx="228" cy="230" r="5"/><circle cx="92" cy="240" r="5"/>
+      </g>
+      <g fill="#9E3B52">
+        <circle cx="275" cy="70" r="2.2"/><circle cx="215" cy="138" r="2.5"/><circle cx="176" cy="76" r="2"/><circle cx="228" cy="230" r="2"/>
+      </g>
+    </svg>
+
+    <svg class="w-80 h-80 sm:w-96 sm:h-96 opacity-40 bottom-12 -left-12 absolute" viewBox="0 0 360 360" fill="none">
+      <path d="M-10 340C52 300 104 256 154 202C194 158 232 132 278 108" stroke="#6E3B3B" stroke-width="5" stroke-linecap="round"/>
+      <path d="M88 272C126 282 162 280 196 266" stroke="#6E3B3B" stroke-width="3" stroke-linecap="round"/>
+      <path d="M144 212C152 174 148 138 136 105" stroke="#6E3B3B" stroke-width="2.5" stroke-linecap="round"/>
+      <g fill="#F4B8C4">
+        <circle cx="90" cy="272" r="14"/><circle cx="78" cy="284" r="11"/><circle cx="102" cy="282" r="10"/>
+        <circle cx="154" cy="202" r="16"/><circle cx="140" cy="214" r="12"/><circle cx="168" cy="212" r="11"/>
+        <circle cx="196" cy="266" r="12"/><circle cx="208" cy="274" r="9"/>
+        <circle cx="136" cy="106" r="13"/><circle cx="124" cy="116" r="10"/><circle cx="146" cy="116" r="9"/>
+        <circle cx="275" cy="110" r="11"/><circle cx="286" cy="118" r="8"/>
+      </g>
+      <g fill="#FCE2E7">
+        <circle cx="90" cy="272" r="6"/><circle cx="154" cy="202" r="7"/><circle cx="196" cy="266" r="5"/><circle cx="136" cy="106" r="5"/>
+      </g>
+      <g fill="#9E3B52">
+        <circle cx="90" cy="272" r="2.2"/><circle cx="154" cy="202" r="2.5"/><circle cx="136" cy="106" r="2"/>
+      </g>
+    </svg>
+
+    <svg class="w-5 h-5 absolute top-36 left-10 opacity-55 petal-drift" viewBox="0 0 24 24">
+      <path d="M12 2C7 7 5 13 12 21C19 13 17 7 12 2Z" fill="#F2AEBE"/>
+    </svg>
+    <svg class="w-4 h-4 absolute top-72 right-12 opacity-50 petal-drift-slow" viewBox="0 0 24 24">
+      <path d="M12 2C7 7 5 13 12 21C19 13 17 7 12 2Z" fill="#F5C2CE"/>
+    </svg>
+    <svg class="w-5 h-5 absolute bottom-52 right-24 opacity-45 petal-drift" viewBox="0 0 24 24">
+      <path d="M12 2C7 7 5 13 12 21C19 13 17 7 12 2Z" fill="#F2AEBE"/>
+    </svg>
+    <svg class="w-4 h-4 absolute top-1/2 left-6 opacity-45 petal-drift-slow" viewBox="0 0 24 24">
+      <path d="M12 2C7 7 5 13 12 21C19 13 17 7 12 2Z" fill="#F5C2CE"/>
+    </svg>
+  </div>
+
+  <!-- Top Sticky Header -->
+  <header class="sticky top-0 z-40 glass-header border-b border-burgundy/10">
+    <div class="max-w-lg mx-auto px-4 pt-3 pb-2.5">
+      <div class="flex items-center justify-between gap-2">
+        <button id="brandLogoBtn" type="button" class="flex items-center gap-2.5 text-left focus:outline-none group">
+          <div class="w-10 h-10 rounded-xl bg-burgundy text-goldLight flex items-center justify-center shadow-sm active:scale-95 transition">
+            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+              <path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z"/>
+            </svg>
+          </div>
+          <div>
+            <h1 class="font-serif text-[22px] sm:text-2xl font-bold italic leading-none text-burgundy tracking-[0.04em] whitespace-nowrap">Nakshatra Jewellers</h1>
+            <p class="text-[10px] font-semibold uppercase tracking-[0.18em] text-burgundy/65 mt-1">Chopda • Since 2013</p>
+          </div>
+        </button>
+
+        <button onclick="switchTab('shortlist')" class="relative px-3 py-1.5 rounded-full bg-champagne/90 border border-burgundy/15 text-burgundy text-xs font-semibold flex items-center gap-1.5 active:scale-95 transition">
+          <span>♥</span>
+          <span id="shortlistCount">0</span>
+        </button>
+      </div>
+
+      <div class="mt-2.5 relative">
+        <input id="searchInput" type="text" placeholder="Search necklaces, kada, silver 925..."
+          class="w-full pl-9 pr-4 py-2 rounded-xl bg-white/95 border border-burgundy/15 text-xs text-burgundy placeholder:text-burgundy/40 focus:outline-none focus:border-burgundy" />
+        <svg class="w-4 h-4 text-burgundy/45 absolute left-3 top-2.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/>
+        </svg>
+      </div>
+    </div>
+
+    <!-- Scrollable 4-Metal Live Rate Ticker -->
+    <div class="bg-burgundy text-ivory px-4 py-1.5">
+      <div class="max-w-lg mx-auto flex items-center justify-between text-[11px]">
+        <div class="flex items-center gap-3 overflow-x-auto no-scrollbar whitespace-nowrap pr-2">
+          <span class="flex items-center gap-1.5">
+            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+            <span class="text-ivory/75">24K:</span>
+            <strong id="headerGold24Rate" class="text-goldLight font-semibold">₹85,600 /10g</strong>
+          </span>
+          <span class="text-ivory/30">|</span>
+          <span class="flex items-center gap-1">
+            <span class="text-ivory/75">22K:</span>
+            <strong id="headerGold22Rate" class="text-goldLight font-semibold">₹78,500 /10g</strong>
+          </span>
+          <span class="text-ivory/30">|</span>
+          <span class="flex items-center gap-1">
+            <span class="text-ivory/75">Silver 999:</span>
+            <strong id="headerSilver999Rate" class="text-goldLight font-semibold">₹940 /10g</strong>
+          </span>
+          <span class="text-ivory/30">|</span>
+          <span class="flex items-center gap-1">
+            <span class="text-ivory/75">Silver 925:</span>
+            <strong id="headerSilver925Rate" class="text-goldLight font-semibold">₹880 /10g</strong>
+          </span>
+        </div>
+        <button onclick="switchTab('rates')" class="text-goldLight font-semibold underline underline-offset-2 ml-1 shrink-0">Rates ›</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="relative z-10 max-w-lg mx-auto px-4 pt-4">
+
+    <!-- TAB 1: CATALOGUE -->
+    <section id="tab-catalogue" class="space-y-4">
+      <div class="rounded-3xl bg-gradient-to-br from-burgundy via-burgundy to-burgundyDark text-ivory p-5 relative overflow-hidden card-shadow border border-goldLight/20">
+        <div class="relative z-10">
+          <span class="inline-block px-2.5 py-0.5 rounded-full bg-gold/25 border border-goldLight/40 text-goldLight text-[10px] font-semibold uppercase tracking-widest">
+            Chopda Signature Collection
+          </span>
+          <h2 class="font-serif text-2xl font-bold mt-2 leading-tight">Timeless Gold &amp; Silver Artistry</h2>
+          <p class="text-xs text-ivory/85 mt-2 leading-relaxed">
+            We bring you jewellery for every occasion and every generation. Experience exceptional quality, unmatched variety, and designs that make every moment truly special.
+          </p>
+          <p class="font-serif italic text-sm text-goldLight mt-2">
+            “Where Trust Meets Elegance, and Every Creation Tells a Story.”
+          </p>
+          <div class="flex gap-2.5 mt-4">
+            <button onclick="filterCategory('All')" class="px-3.5 py-2 rounded-xl bg-gold text-burgundyDark text-xs font-bold shadow-sm active:scale-95 transition">
+              Explore Designs
+            </button>
+            <button onclick="switchTab('rates')" class="px-3.5 py-2 rounded-xl bg-white/10 border border-white/20 text-ivory text-xs font-semibold active:scale-95 transition">
+              View Live Rates
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Jewellery for All Occasions: 3 Models Showcase -->
+      <div class="rounded-3xl glass-card border border-burgundy/15 p-4 card-shadow space-y-3">
+        <div class="text-center">
+          <span class="text-[9px] font-bold uppercase tracking-[0.2em] text-gold">Curated Styling</span>
+          <h3 class="font-serif text-xl font-bold text-burgundy leading-tight mt-0.5">Jewellery for All Occasions</h3>
+        </div>
+        <div class="grid grid-cols-3 gap-2.5">
+          <!-- Model 1: Traditional Clothing -->
+          <div onclick="filterCategory('Traditional')" class="group cursor-pointer rounded-2xl overflow-hidden bg-champagne/60 border border-burgundy/10 relative">
+            <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=500&q=80"
+                 alt="Traditional Jewellery Styling"
+                 class="w-full h-36 object-cover object-top group-hover:scale-105 transition duration-300" loading="lazy" />
+            <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-burgundyDark/90 via-burgundyDark/45 to-transparent p-2 pt-6 text-center">
+              <p class="text-[10px] font-bold text-ivory leading-tight">Traditional</p>
+              <p class="text-[8px] text-goldLight">Festive &amp; Bridal</p>
+            </div>
+          </div>
+          <!-- Model 2: Daily Clothing -->
+          <div onclick="filterCategory('Kadas')" class="group cursor-pointer rounded-2xl overflow-hidden bg-champagne/60 border border-burgundy/10 relative">
+            <img src="https://images.unsplash.com/photo-1589156280159-27698a70f29e?auto=format&fit=crop&w=500&q=80"
+                 alt="Daily Wear Jewellery Styling"
+                 class="w-full h-36 object-cover object-top group-hover:scale-105 transition duration-300" loading="lazy" />
+            <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-burgundyDark/90 via-burgundyDark/45 to-transparent p-2 pt-6 text-center">
+              <p class="text-[10px] font-bold text-ivory leading-tight">Daily Wear</p>
+              <p class="text-[8px] text-goldLight">Light &amp; Effortless</p>
+            </div>
+          </div>
+          <!-- Model 3: Office Clothing -->
+          <div onclick="filterCategory('Rings')" class="group cursor-pointer rounded-2xl overflow-hidden bg-champagne/60 border border-burgundy/10 relative">
+            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=500&q=80"
+                 alt="Office Wear Jewellery Styling"
+                 class="w-full h-36 object-cover object-top group-hover:scale-105 transition duration-300" loading="lazy" />
+            <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-burgundyDark/90 via-burgundyDark/45 to-transparent p-2 pt-6 text-center">
+              <p class="text-[10px] font-bold text-ivory leading-tight">Office Wear</p>
+              <p class="text-[8px] text-goldLight">Minimal &amp; Chic</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="categoryPills" class="flex gap-2 overflow-x-auto no-scrollbar pb-1"></div>
+      <div id="productGrid" class="grid grid-cols-2 gap-3"></div>
+
+      <div class="rounded-3xl bg-champagne/90 border border-burgundy/15 p-5 text-center mt-2 card-shadow">
+        <p class="text-[10px] font-bold uppercase tracking-[0.18em] text-burgundy/70">Bespoke Showroom Service</p>
+        <h3 class="font-serif text-xl font-bold text-burgundy mt-1">Have a Custom Design in Mind?</h3>
+        <p class="text-xs text-burgundy/75 mt-1 leading-relaxed">
+          Share any reference photo with our Chopda showroom team for custom crafting in Gold, Silver 999, or Silver 925.
+        </p>
+        <button onclick="openWhatsAppGeneral('Hello Nakshatra Jewellers, I have a custom ornament design reference to share.')"
+          class="mt-3.5 w-full py-2.5 rounded-xl bg-burgundy text-ivory text-xs font-semibold flex items-center justify-center gap-2 shadow-sm active:scale-98 transition">
+          <span>Chat on WhatsApp</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- TAB 2: LIVE RATES (ALL 4 METALS) -->
+    <section id="tab-rates" class="hidden space-y-4">
+      <div class="rounded-3xl glass-card border border-burgundy/15 p-5 card-shadow">
+        <div class="flex items-center justify-between">
+          <div>
+            <span class="text-[10px] font-bold uppercase tracking-widest text-gold">Chopda Bullion Desk</span>
+            <h2 class="font-serif text-2xl font-bold text-burgundy">Today's Live Metal Rates</h2>
+          </div>
+          <span class="px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 text-[10px] font-bold border border-emerald-200">
+            ● Live Sync
+          </span>
+        </div>
+        <p id="rateUpdatedTime" class="text-[11px] text-burgundy/60 mt-1">Updated by Showroom</p>
+
+        <p class="text-[10px] font-bold uppercase tracking-wider text-burgundy/60 mt-4 mb-2">Gold Rates</p>
+        <div class="grid grid-cols-2 gap-3">
+          <div class="p-3.5 rounded-2xl bg-ivory/95 border border-burgundy/10">
+            <p class="text-[11px] font-semibold text-burgundy/75">24K Gold</p>
+            <p id="cardGold24_10g" class="font-serif text-2xl font-bold text-burgundy mt-1">₹85,600</p>
+            <p id="cardGold24_1g" class="text-[11px] text-gold font-semibold mt-0.5">₹8,560 / gram</p>
+          </div>
+          <div class="p-3.5 rounded-2xl bg-ivory/95 border border-burgundy/10">
+            <p class="text-[11px] font-semibold text-burgundy/75">22K Gold</p>
+            <p id="cardGold22_10g" class="font-serif text-2xl font-bold text-burgundy mt-1">₹78,500</p>
+            <p id="cardGold22_1g" class="text-[11px] text-gold font-semibold mt-0.5">₹7,850 / gram</p>
+          </div>
+        </div>
+
+        <p class="text-[10px] font-bold uppercase tracking-wider text-burgundy/60 mt-4 mb-2">Silver Rates</p>
+        <div class="grid grid-cols-2 gap-3">
+          <div class="p-3.5 rounded-2xl bg-ivory/95 border border-burgundy/10">
+            <p class="text-[11px] font-semibold text-burgundy/75">Silver 999</p>
+            <p id="cardSilver999_10g" class="font-serif text-2xl font-bold text-burgundy mt-1">₹940</p>
+            <p id="cardSilver999_1g" class="text-[11px] text-gold font-semibold mt-0.5">₹94.0 / gram</p>
+          </div>
+          <div class="p-3.5 rounded-2xl bg-ivory/95 border border-burgundy/10">
+            <p class="text-[11px] font-semibold text-burgundy/75">Silver 925</p>
+            <p id="cardSilver925_10g" class="font-serif text-2xl font-bold text-burgundy mt-1">₹880</p>
+            <p id="cardSilver925_1g" class="text-[11px] text-gold font-semibold mt-0.5">₹88.0 / gram</p>
+          </div>
+        </div>
+
+        <div class="mt-4 p-3 rounded-2xl bg-champagne/75 text-[11px] text-burgundy/85 leading-relaxed">
+          * Catalogue estimates show an approximate price based on today's live rate and ornament weight. Final billing reflects exact net weight at the showroom.
+        </div>
+
+        <button onclick="openWhatsAppGeneral('Hello Nakshatra Jewellers, please confirm today's booking rate for Gold/Silver.')"
+          class="mt-4 w-full py-3 rounded-xl bg-burgundy text-ivory text-xs font-bold shadow-sm">
+          Lock Today's Rate on WhatsApp
+        </button>
+      </div>
+    </section>
+
+    <!-- TAB 3: SHORTLIST -->
+    <section id="tab-shortlist" class="hidden space-y-3">
+      <div class="flex items-center justify-between">
+        <h2 class="font-serif text-2xl font-bold text-burgundy">Your Saved Shortlist</h2>
+        <button onclick="shareShortlistWhatsApp()" class="px-3 py-1.5 rounded-xl bg-burgundy text-ivory text-xs font-semibold">
+          Send List on WhatsApp
+        </button>
+      </div>
+      <div id="shortlistContainer" class="space-y-2.5"></div>
+    </section>
+
+    <!-- TAB 4: SHOWROOM -->
+    <section id="tab-showroom" class="hidden space-y-4">
+      <div class="rounded-3xl glass-card border border-burgundy/15 p-5 card-shadow space-y-3">
+        <span class="text-[10px] font-bold uppercase tracking-widest text-gold">Trusted Since October 10, 2013</span>
+        <h2 class="font-serif text-2xl font-bold text-burgundy">Nakshatra Jewellers, Chopda</h2>
+        <p class="text-xs text-burgundy/80 leading-relaxed">
+          Serving Chopda &amp; Jalgaon district with fine Gold ornaments, bullion, and pure Silver 999 &amp; Silver 925 jewellery.
+        </p>
+        <div class="pt-2 border-t border-burgundy/10 space-y-2 text-xs">
+          <p><strong class="text-burgundy">Address:</strong> Main Market Road, Chopda, Dist. Jalgaon, Maharashtra</p>
+          <p><strong class="text-burgundy">Showroom Hours:</strong> 10:30 AM – 8:30 PM (All Days)</p>
+          <p><strong class="text-burgundy">Direct Desk:</strong> +91 70201 40155</p>
+        </div>
+        <button onclick="openWhatsAppGeneral('Hello Nakshatra Jewellers, I would like to visit your Chopda showroom.')"
+          class="w-full py-3 rounded-xl bg-burgundy text-ivory text-xs font-bold mt-2">
+          Book Showroom Visit on WhatsApp
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Bottom Navigation Bar (Minimalist Fine-Line Editorial Icons) -->
+  <nav class="fixed bottom-0 inset-x-0 z-40 bg-white/92 backdrop-blur-md border-t border-burgundy/10 shadow-[0_-6px_22px_-10px_rgba(74,18,32,0.10)]">
+    <div class="max-w-lg mx-auto grid grid-cols-4 py-2.5 px-2 text-[10px] tracking-wide font-semibold">
+      <button onclick="switchTab('catalogue')" id="nav-catalogue" class="flex flex-col items-center justify-center gap-1 text-burgundy transition">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.4" viewBox="0 0 24 24">
+          <rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/>
+          <rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/>
+          <rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/>
+          <rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/>
+        </svg>
+        <span>Catalogue</span>
+      </button>
+      <button onclick="switchTab('rates')" id="nav-rates" class="flex flex-col items-center justify-center gap-1 text-burgundy/45 transition">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.4" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="8.5"/>
+          <path stroke-linecap="round" d="M12 7.5v9M9.5 10c0-1.1 1.1-1.8 2.5-1.8s2.5.7 2.5 1.8-1.1 1.6-2.5 1.8-2.5.8-2.5 1.9 1.1 1.8 2.5 1.8 2.5-.7 2.5-1.8"/>
+        </svg>
+        <span>Rates</span>
+      </button>
+      <button onclick="switchTab('shortlist')" id="nav-shortlist" class="flex flex-col items-center justify-center gap-1 text-burgundy/45 transition">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.4" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M12 20.2s-7-4.4-8.8-8.8C1.7 7.9 4.2 4.8 7.5 4.8c1.9 0 3.5 1 4.5 2.4 1-1.4 2.6-2.4 4.5-2.4 3.3 0 5.8 3.1 4.3 6.6-1.8 4.4-8.8 8.8-8.8 8.8z"/>
+        </svg>
+        <span>Shortlist</span>
+      </button>
+      <button onclick="switchTab('showroom')" id="nav-showroom" class="flex flex-col items-center justify-center gap-1 text-burgundy/45 transition">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.4" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M12 21s6.5-5.4 6.5-10.5a6.5 6.5 0 1 0-13 0C5.5 15.6 12 21 12 21z"/>
+          <circle cx="12" cy="10.5" r="2.2"/>
+        </svg>
+        <span>Showroom</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Ornament Detail Modal -->
+  <div id="detailModal" class="fixed inset-0 z-50 hidden bg-black/60 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4">
+    <div class="bg-ivory w-full max-w-lg rounded-t-3xl sm:rounded-3xl p-5 max-h-[90vh] overflow-y-auto space-y-4">
+      <div class="flex items-center justify-between">
+        <span id="modalCode" class="text-xs font-bold uppercase tracking-wider text-gold">NJ-101</span>
+        <button onclick="closeDetailModal()" class="w-8 h-8 rounded-full bg-burgundy/10 text-burgundy font-bold">✕</button>
+      </div>
+      <img id="modalImg" src="" alt="" class="w-full h-56 object-cover rounded-2xl bg-champagne" />
+      <div class="flex items-center justify-between gap-2">
+        <h3 id="modalTitle" class="font-serif text-2xl font-bold text-burgundy"></h3>
+        <span id="modalStockBadge" class="px-2.5 py-1 rounded-full text-[10px] font-bold shrink-0"></span>
+      </div>
+
+      <div class="p-4 rounded-2xl bg-white border border-burgundy/10 space-y-3">
+        <div class="grid grid-cols-2 gap-2.5">
+          <div class="p-3 rounded-xl bg-ivory border border-burgundy/10">
+            <span class="text-[10px] font-bold uppercase tracking-wider text-burgundy/60">Net Weight</span>
+            <p id="modalWeight" class="font-serif text-xl font-bold text-burgundy mt-0.5"></p>
+          </div>
+          <div class="p-3 rounded-xl bg-ivory border border-burgundy/10">
+            <span class="text-[10px] font-bold uppercase tracking-wider text-burgundy/60">Today's Rate</span>
+            <p id="modalRate" class="font-serif text-xl font-bold text-burgundy mt-0.5"></p>
+          </div>
+        </div>
+
+        <div class="pt-2.5 border-t border-burgundy/10 flex items-center justify-between gap-2">
+          <div>
+            <p class="text-[10px] font-bold uppercase tracking-wider text-gold">Approximate Price</p>
+            <p id="modalPriceRange" class="font-serif text-2xl font-bold text-burgundy mt-0.5"></p>
+          </div>
+          <button id="modalShortlistBtn" class="px-3.5 py-2 rounded-xl border border-burgundy/20 text-xs font-semibold text-burgundy shrink-0">
+            ♥ Save
+          </button>
+        </div>
+      </div>
+
+      <button id="modalWhatsappBtn" class="w-full py-3.5 rounded-xl bg-burgundy text-ivory text-xs font-bold shadow-md">
+        Inquire / Book on WhatsApp
+      </button>
+    </div>
+  </div>
+
+  <!-- PIN Prompt Modal -->
+  <div id="pinModal" class="fixed inset-0 z-50 hidden bg-black/65 flex items-center justify-center p-4">
+    <div class="bg-ivory w-full max-w-xs rounded-2xl p-5 text-center space-y-3">
+      <h3 class="font-serif text-xl font-bold text-burgundy">Showroom Owner Access</h3>
+      <p class="text-xs text-burgundy/70">Enter 6-digit Owner PIN to update live public rates &amp; stock.</p>
+      <input id="pinInput" type="password" inputmode="numeric" maxlength="6" placeholder="••••••"
+        class="w-full text-center tracking-[0.4em] text-lg font-bold py-2.5 rounded-xl bg-white border border-burgundy/20 focus:outline-none focus:border-burgundy" />
+      <p id="pinError" class="text-[11px] text-red-600 hidden">Incorrect PIN. Try again.</p>
+      <div class="flex gap-2 pt-1">
+        <button onclick="closePinModal()" class="flex-1 py-2.5 rounded-xl bg-burgundy/10 text-burgundy text-xs font-semibold">Cancel</button>
+        <button onclick="verifyPin()" class="flex-1 py-2.5 rounded-xl bg-burgundy text-ivory text-xs font-bold">Unlock</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- OWNER MODE DRAWER (REFINED AESTHETIC LAYOUT) -->
+  <div id="ownerModal" class="fixed inset-0 z-50 hidden bg-black/70 backdrop-blur-xs flex items-end sm:items-center justify-center">
+    <div class="bg-gradient-to-b from-ivory to-[#F8EFEA] w-full max-w-lg rounded-t-3xl sm:rounded-3xl p-5 max-h-[92vh] overflow-y-auto space-y-4 border border-burgundy/15">
+      <div class="flex items-center justify-between border-b border-burgundy/10 pb-3">
+        <div>
+          <span class="text-[10px] font-bold uppercase tracking-widest text-emerald-700">● Owner Desk</span>
+          <h3 class="font-serif text-2xl font-bold text-burgundy">Rates &amp; Stock Manager</h3>
+        </div>
+        <button onclick="closeOwnerModal()" class="w-8 h-8 rounded-full bg-burgundy/10 text-burgundy font-bold">✕</button>
+      </div>
+
+      <!-- 1. Daily 4-Metal Rates Inputs -->
+      <div class="p-4 rounded-2xl bg-white/95 border border-burgundy/15 space-y-3 card-shadow">
+        <p class="text-xs font-bold text-burgundy uppercase tracking-wider">1. Today's Metal Rates (per 10g)</p>
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="text-[11px] font-semibold text-burgundy/75">24K Gold (₹ / 10g)</label>
+            <input id="ownerGold24Input" type="number" class="mt-1 w-full px-3 py-2 rounded-xl bg-ivory border border-burgundy/20 text-sm font-bold text-burgundy" />
+          </div>
+          <div>
+            <label class="text-[11px] font-semibold text-burgundy/75">22K Gold (₹ / 10g)</label>
+            <input id="ownerGold22Input" type="number" class="mt-1 w-full px-3 py-2 rounded-xl bg-ivory border border-burgundy/20 text-sm font-bold text-burgundy" />
+          </div>
+          <div>
+            <label class="text-[11px] font-semibold text-burgundy/75">Silver 999 (₹ / 10g)</label>
+            <input id="ownerSilver999Input" type="number" class="mt-1 w-full px-3 py-2 rounded-xl bg-ivory border border-burgundy/20 text-sm font-bold text-burgundy" />
+          </div>
+          <div>
+            <label class="text-[11px] font-semibold text-burgundy/75">Silver 925 (₹ / 10g)</label>
+            <input id="ownerSilver925Input" type="number" class="mt-1 w-full px-3 py-2 rounded-xl bg-ivory border border-burgundy/20 text-sm font-bold text-burgundy" />
+          </div>
+        </div>
+      </div>
+
+      <!-- 2. Add New Ornament to Catalogue -->
+      <div class="p-4 rounded-2xl bg-white/95 border border-burgundy/15 space-y-3 card-shadow">
+        <p class="text-xs font-bold text-burgundy uppercase tracking-wider">2. Add New Ornament</p>
+        <div class="space-y-2.5">
+          <input id="newItemName" type="text" placeholder="Design Name (e.g. Rani Haar)"
+            class="w-full px-3.5 py-2.5 rounded-xl bg-ivory border border-burgundy/20 text-xs font-medium text-burgundy placeholder:text-burgundy/45" />
+          <div class="grid grid-cols-2 gap-2.5">
+            <select id="newItemCategory" class="w-full px-3 py-2.5 rounded-xl bg-ivory border border-burgundy/20 text-xs font-semibold text-burgundy">
+              <option value="Bridal">Bridal</option>
+              <option value="Kadas">Kadas</option>
+              <option value="Traditional">Traditional</option>
+              <option value="Rings">Rings</option>
+              <option value="Silver 925">Silver 925</option>
+              <option value="Silver 999">Silver 999</option>
+            </select>
+            <select id="newItemMetal" class="w-full px-3 py-2.5 rounded-xl bg-ivory border border-burgundy/20 text-xs font-semibold text-burgundy">
+              <option value="gold22">22K Gold</option>
+              <option value="gold24">24K Gold</option>
+              <option value="silver999">Silver 999</option>
+              <option value="silver925">Silver 925</option>
+            </select>
+          </div>
+          <div class="grid grid-cols-2 gap-2.5">
+            <input id="newItemWeight" type="number" step="0.01" placeholder="Weight (grams)"
+              class="w-full px-3.5 py-2.5 rounded-xl bg-ivory border border-burgundy/20 text-xs font-medium text-burgundy placeholder:text-burgundy/45" />
+            <select id="newItemStatus" class="w-full px-3 py-2.5 rounded-xl bg-ivory border border-burgundy/20 text-xs font-semibold text-burgundy">
+              <option value="Ready in Showroom">Ready in Showroom</option>
+              <option value="Made to Order">Made to Order</option>
+              <option value="Sold Out">Sold Out</option>
+            </select>
+          </div>
+          <div class="pt-0.5">
+            <label class="block text-[11px] font-semibold text-burgundy/75 mb-1.5">Ornament Photo</label>
+            <input id="newItemPhotoFile" type="file" accept="image/*"
+              class="w-full text-xs text-burgundy file:mr-3 file:py-2 file:px-3.5 file:rounded-xl file:border-0 file:text-xs file:font-semibold file:bg-champagne file:text-burgundy" />
+          </div>
+        </div>
+        <button type="button" onclick="addNewOrnament()"
+          class="w-full py-2.5 rounded-xl bg-champagne hover:bg-[#ecd7d1] border border-burgundy/20 text-burgundy text-xs font-bold active:scale-98 transition">
+          + Add Item to List
+        </button>
+      </div>
+
+      <!-- 3. Stock Status Controls -->
+      <div class="p-4 rounded-2xl bg-white/95 border border-burgundy/15 space-y-2.5 card-shadow">
+        <p class="text-xs font-bold text-burgundy uppercase tracking-wider">3. Stock Status</p>
+        <div id="ownerStockList" class="space-y-2 max-h-60 overflow-y-auto pr-0.5"></div>
+      </div>
+
+      <p id="syncStatusMsg" class="text-xs text-center font-semibold text-burgundy hidden"></p>
+
+      <button id="publishPublicBtn" onclick="publishToPublic()"
+        class="w-full py-3.5 rounded-2xl bg-burgundy text-ivory text-xs font-bold shadow-md active:scale-98 transition">
+        Save &amp; Publish to All Customers
+      </button>
+    </div>
+  </div>
+
+  <script>
+    const WHATSAPP_NUMBER = '917020140155';
+    const OWNER_PIN = '230104';
+
+    // Public Cloud Sync Endpoint (requires HTTPS hosting like GitHub Pages — blocked in offline content:// file viewer)
+    const CLOUD_SYNC_URL = 'https://jsonblob.com/api/jsonBlob/0193a8e4-7b2c-7d10-9f4e-8c1a2b3d4e5f';
+
+    const DEFAULT_PRODUCTS = [
+      {
+        id: 'NJ-101',
+        name: 'Rajwada Bridal Choker Set',
+        category: 'Bridal',
+        metal: 'gold22',
+        weight: 38.50,
+        status: 'Ready in Showroom',
+        image: 'https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=700&q=80'
+      },
+      {
+        id: 'NJ-102',
+        name: 'Royal Screw Kada Pair',
+        category: 'Kadas',
+        metal: 'gold22',
+        weight: 24.20,
+        status: 'Ready in Showroom',
+        image: 'https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=700&q=80'
+      },
+      {
+        id: 'NJ-103',
+        name: 'Maharashtrian Kolhapuri Saaj',
+        category: 'Traditional',
+        metal: 'gold22',
+        weight: 31.80,
+        status: 'Made to Order',
+        image: 'https://images.unsplash.com/photo-1601121141797-c7d2227a1527?auto=format&fit=crop&w=700&q=80'
+      },
+      {
+        id: 'NJ-104',
+        name: 'Temple Lakshmi Long Haram',
+        category: 'Bridal',
+        metal: 'gold22',
+        weight: 44.00,
+        status: 'Ready in Showroom',
+        image: 'https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=700&q=80'
+      },
+      {
+        id: 'NJ-105',
+        name: 'Cartier-Style Solitaire Kada',
+        category: 'Kadas',
+        metal: 'gold22',
+        weight: 16.40,
+        status: 'Ready in Showroom',
+        image: 'https://images.unsplash.com/photo-1573408301185-9146fe634ad0?auto=format&fit=crop&w=700&q=80'
+      },
+      {
+        id: 'NJ-106',
+        name: '925 Sterling Silver Payal Pair',
+        category: 'Silver 925',
+        metal: 'silver925',
+        weight: 68.00,
+        status: 'Ready in Showroom',
+        image: 'https://images.unsplash.com/photo-1602751584552-8ba73aad10e1?auto=format&fit=crop&w=700&q=80'
+      },
+      {
+        id: 'NJ-107',
+        name: 'Royal Floral Cocktail Ring',
+        category: 'Rings',
+        metal: 'gold22',
+        weight: 7.45,
+        status: 'Ready in Showroom',
+        image: 'https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=700&q=80'
+      },
+      {
+        id: 'NJ-108',
+        name: 'Pure 999 Silver Pooja Thali Set',
+        category: 'Silver 999',
+        metal: 'silver999',
+        weight: 210.00,
+        status: 'Made to Order',
+        image: 'https://images.unsplash.com/photo-1617038224558-28ad3fb558a7?auto=format&fit=crop&w=700&q=80'
+      }
+    ];
+
+    let state = {
+      gold24_10g: Number(localStorage.getItem('nj_gold24_10g')) || 85600,
+      gold22_10g: Number(localStorage.getItem('nj_gold22_10g')) || 78500,
+      silver999_10g: Number(localStorage.getItem('nj_silver999_10g')) || 940,
+      silver925_10g: Number(localStorage.getItem('nj_silver925_10g')) || 880,
+      updatedAt: localStorage.getItem('nj_updatedAt') || 'Today • Chopda Showroom',
+      stockMap: JSON.parse(localStorage.getItem('nj_stockMap') || '{}'),
+      customProducts: JSON.parse(localStorage.getItem('nj_customProducts') || '[]'),
+      removedIds: JSON.parse(localStorage.getItem('nj_removedIds') || '[]'),
+      shortlist: JSON.parse(localStorage.getItem('nj_shortlist') || '[]'),
+      activeCategory: 'All',
+      searchQuery: ''
+    };
+
+    function getAllProducts() {
+      const combined = [...DEFAULT_PRODUCTS, ...state.customProducts];
+      return combined.filter(p => !state.removedIds.includes(p.id));
+    }
+
+    function getProductStatus(product) {
+      return state.stockMap[product.id] || product.status;
+    }
+
+    function getMetalRatePerGram(metal) {
+      if (metal === 'gold24') return state.gold24_10g / 10;
+      if (metal === 'silver999') return state.silver999_10g / 10;
+      if (metal === 'silver925') return state.silver925_10g / 10;
+      return state.gold22_10g / 10;
+    }
+
+    function getMetalRatePer10g(metal) {
+      if (metal === 'gold24') return state.gold24_10g;
+      if (metal === 'silver999') return state.silver999_10g;
+      if (metal === 'silver925') return state.silver925_10g;
+      return state.gold22_10g;
+    }
+
+    // Silver 925 has zero making charges added; other items use approximate range
+    function calculatePriceRange(product) {
+      const baseMetalValue = getMetalRatePerGram(product.metal) * product.weight;
+      if (product.metal === 'silver925') {
+        const exactSilver925 = Math.round(baseMetalValue);
+        return { lowPrice: exactSilver925, highPrice: exactSilver925, isExact: true };
+      }
+      const lowPrice = Math.round(baseMetalValue * 1.08);
+      const highPrice = Math.round(baseMetalValue * 1.12);
+      return { lowPrice, highPrice, isExact: false };
+    }
+
+    function formatPriceDisplay(range) {
+      if (range.isExact || range.lowPrice === range.highPrice) {
+        return formatINR(range.lowPrice);
+      }
+      return `${formatINR(range.lowPrice)} to ${formatINR(range.highPrice)}`;
+    }
+
+    function formatINR(num) {
+      return '₹' + Number(num).toLocaleString('en-IN');
+    }
+
+    function compressImageFile(file) {
+      return new Promise((resolve) => {
+        if (!file) {
+          resolve('https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=700&q=80');
+          return;
+        }
+        const reader = new FileReader();
+        reader.onload = (e) => {
+          const img = new Image();
+          img.onload = () => {
+            const canvas = document.createElement('canvas');
+            const maxW = 480;
+            const scale = Math.min(1, maxW / img.width);
+            canvas.width = img.width * scale;
+            canvas.height = img.height * scale;
+            const ctx = canvas.getContext('2d');
+            ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+            resolve(canvas.toDataURL('image/jpeg', 0.65));
+          };
+          img.src = e.target.result;
+        };
+        reader.readAsDataURL(file);
+      });
+    }
+
+    async function addNewOrnament() {
+      const name = document.getElementById('newItemName').value.trim();
+      const category = document.getElementById('newItemCategory').value;
+      const metal = document.getElementById('newItemMetal').value;
+      const weight = parseFloat(document.getElementById('newItemWeight').value);
+      const status = document.getElementById('newItemStatus').value;
+      const fileInput = document.getElementById('newItemPhotoFile');
+
+      if (!name || isNaN(weight) || weight <= 0) {
+        alert('Please enter the ornament name and weight in grams.');
+        return;
+      }
+
+      const existingCount = DEFAULT_PRODUCTS.length + state.customProducts.length;
+      const newId = `NJ-${101 + existingCount}`;
+      const imageDataUrl = await compressImageFile(fileInput.files[0]);
+
+      const newProduct = {
+        id: newId,
+        name,
+        category,
+        metal,
+        weight: Number(weight.toFixed(2)),
+        status,
+        image: imageDataUrl
+      };
+
+      state.customProducts.push(newProduct);
+      state.stockMap[newId] = status;
+
+      localStorage.setItem('nj_customProducts', JSON.stringify(state.customProducts));
+      localStorage.setItem('nj_stockMap', JSON.stringify(state.stockMap));
+
+      document.getElementById('newItemName').value = '';
+      document.getElementById('newItemWeight').value = '';
+      fileInput.value = '';
+
+      renderAll();
+      renderOwnerStockList();
+
+      const msg = document.getElementById('syncStatusMsg');
+      msg.classList.remove('hidden', 'text-red-600');
+      msg.classList.add('text-emerald-700');
+      msg.textContent = `Added ${name} (${newId}). Tap "Save & Publish to All Customers" below to sync.`;
+    }
+
+    function removeOrnament(id) {
+      if (!confirm(`Remove ${id} from the catalogue?`)) return;
+      state.removedIds.push(id);
+      state.customProducts = state.customProducts.filter(p => p.id !== id);
+      localStorage.setItem('nj_removedIds', JSON.stringify(state.removedIds));
+      localStorage.setItem('nj_customProducts', JSON.stringify(state.customProducts));
+      renderAll();
+      renderOwnerStockList();
+    }
+
+    async function loadLivePublicData() {
+      if (window.location.protocol === 'content:' || window.location.protocol === 'file:') return;
+      try {
+        const res = await fetch(`${CLOUD_SYNC_URL}?t=${Date.now()}`, {
+          method: 'GET',
+          headers: { 'Accept': 'application/json' },
+          cache: 'no-store'
+        });
+        if (!res.ok) return;
+        const data = await res.json();
+        if (!data || typeof data !== 'object') return;
+        if (data.gold24_10g) state.gold24_10g = Number(data.gold24_10g);
+        if (data.gold22_10g || data.gold10g) state.gold22_10g = Number(data.gold22_10g || data.gold10g);
+        if (data.silver999_10g || data.silver10g) state.silver999_10g = Number(data.silver999_10g || data.silver10g);
+        if (data.silver925_10g) state.silver925_10g = Number(data.silver925_10g);
+        if (data.stockMap) state.stockMap = data.stockMap;
+        if (Array.isArray(data.customProducts)) state.customProducts = data.customProducts;
+        if (Array.isArray(data.removedIds)) state.removedIds = data.removedIds;
+        if (data.updatedAt) state.updatedAt = data.updatedAt;
+
+        localStorage.setItem('nj_gold24_10g', state.gold24_10g);
+        localStorage.setItem('nj_gold22_10g', state.gold22_10g);
+        localStorage.setItem('nj_silver999_10g', state.silver999_10g);
+        localStorage.setItem('nj_silver925_10g', state.silver925_10g);
+        localStorage.setItem('nj_stockMap', JSON.stringify(state.stockMap));
+        localStorage.setItem('nj_customProducts', JSON.stringify(state.customProducts));
+        localStorage.setItem('nj_removedIds', JSON.stringify(state.removedIds));
+        localStorage.setItem('nj_updatedAt', state.updatedAt);
+
+        renderAll();
+      } catch (e) {
+        console.log('Using local rates cache');
+      }
+    }
+
+    async function publishToPublic() {
+      const newGold24 = Number(document.getElementById('ownerGold24Input').value);
+      const newGold22 = Number(document.getElementById('ownerGold22Input').value);
+      const newSilver999 = Number(document.getElementById('ownerSilver999Input').value);
+      const newSilver925 = Number(document.getElementById('ownerSilver925Input').value);
+      const statusMsg = document.getElementById('syncStatusMsg');
+      const btn = document.getElementById('publishPublicBtn');
+
+      if (!newGold24 || !newGold22 || !newSilver999 || !newSilver925) {
+        alert('Please enter valid rates for 24K Gold, 22K Gold, Silver 999, and Silver 925.');
+        return;
+      }
+
+      const newStockMap = { ...state.stockMap };
+      getAllProducts().forEach(p => {
+        const sel = document.getElementById(`stock-select-${p.id}`);
+        if (sel) newStockMap[p.id] = sel.value;
+      });
+
+      const nowStr = new Date().toLocaleString('en-IN', {
+        day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit'
+      });
+
+      state.gold24_10g = newGold24;
+      state.gold22_10g = newGold22;
+      state.silver999_10g = newSilver999;
+      state.silver925_10g = newSilver925;
+      state.stockMap = newStockMap;
+      state.updatedAt = `Updated ${nowStr}`;
+
+      localStorage.setItem('nj_gold24_10g', state.gold24_10g);
+      localStorage.setItem('nj_gold22_10g', state.gold22_10g);
+      localStorage.setItem('nj_silver999_10g', state.silver999_10g);
+      localStorage.setItem('nj_silver925_10g', state.silver925_10g);
+      localStorage.setItem('nj_stockMap', JSON.stringify(state.stockMap));
+      localStorage.setItem('nj_customProducts', JSON.stringify(state.customProducts));
+      localStorage.setItem('nj_removedIds', JSON.stringify(state.removedIds));
+      localStorage.setItem('nj_updatedAt', state.updatedAt);
+      renderAll();
+
+      btn.disabled = true;
+      btn.textContent = 'Publishing to All Customers...';
+      statusMsg.classList.remove('hidden', 'text-red-600', 'text-emerald-700');
+      statusMsg.textContent = 'Syncing live rates & stock...';
+
+      const payload = {
+        gold24_10g: state.gold24_10g,
+        gold22_10g: state.gold22_10g,
+        silver999_10g: state.silver999_10g,
+        silver925_10g: state.silver925_10g,
+        stockMap: state.stockMap,
+        removedIds: state.removedIds,
+        updatedAt: state.updatedAt
+      };
+
+      // Only include customProducts if total payload size stays compact for reliable sync
+      const compactCustom = state.customProducts.slice(-12);
+      const testBody = JSON.stringify({ ...payload, customProducts: compactCustom });
+      const finalBody = testBody.length < 95000 ? testBody : JSON.stringify(payload);
+
+      if (window.location.protocol === 'content:' || window.location.protocol === 'file:') {
+        statusMsg.classList.add('text-amber-700');
+        statusMsg.textContent = 'Offline file preview detected (content://). Upload index.html to GitHub Pages first so live sync works across all phones!';
+        btn.disabled = false;
+        btn.textContent = 'Save & Publish to All Customers';
+        return;
+      }
+
+      try {
+        const res = await fetch(CLOUD_SYNC_URL, {
+          method: 'PUT',
+          headers: {
+            'Content-Type': 'application/json',
+            'Accept': 'application/json'
+          },
+          body: finalBody
+        });
+
+        if (res.ok) {
+          statusMsg.classList.add('text-emerald-700');
+          statusMsg.textContent = '✓ Live on ALL phones! Customers now see your updated rates & stock.';
+          setTimeout(() => closeOwnerModal(), 1300);
+        } else {
+          throw new Error('HTTP ' + res.status);
+        }
+      } catch (err) {
+        statusMsg.classList.add('text-amber-700');
+        statusMsg.textContent = 'Saved on your phone only—other phones did NOT get this update yet. Check mobile data/Wi-Fi and tap Save again.';
+      } finally {
+        btn.disabled = false;
+        btn.textContent = 'Save & Publish to All Customers';
+      }
+    }
+
+    function renderRates() {
+      document.getElementById('headerGold24Rate').textContent = `${formatINR(state.gold24_10g)} /10g`;
+      document.getElementById('headerGold22Rate').textContent = `${formatINR(state.gold22_10g)} /10g`;
+      document.getElementById('headerSilver999Rate').textContent = `${formatINR(state.silver999_10g)} /10g`;
+      document.getElementById('headerSilver925Rate').textContent = `${formatINR(state.silver925_10g)} /10g`;
+
+      document.getElementById('cardGold24_10g').textContent = formatINR(state.gold24_10g);
+      document.getElementById('cardGold24_1g').textContent = `${formatINR(Math.round(state.gold24_10g / 10))} / gram`;
+      document.getElementById('cardGold22_10g').textContent = formatINR(state.gold22_10g);
+      document.getElementById('cardGold22_1g').textContent = `${formatINR(Math.round(state.gold22_10g / 10))} / gram`;
+
+      document.getElementById('cardSilver999_10g').textContent = formatINR(state.silver999_10g);
+      document.getElementById('cardSilver999_1g').textContent = `${formatINR((state.silver999_10g / 10).toFixed(1))} / gram`;
+      document.getElementById('cardSilver925_10g').textContent = formatINR(state.silver925_10g);
+      document.getElementById('cardSilver925_1g').textContent = `${formatINR((state.silver925_10g / 10).toFixed(1))} / gram`;
+
+      document.getElementById('rateUpdatedTime').textContent = state.updatedAt;
+    }
+
+    function renderCategories() {
+      const cats = ['All', 'Bridal', 'Kadas', 'Traditional', 'Rings', 'Silver 925', 'Silver 999'];
+      const container = document.getElementById('categoryPills');
+      container.innerHTML = cats.map(c => {
+        const active = state.activeCategory === c;
+        return `<button onclick="filterCategory('${c}')"
+          class="px-3.5 py-1.5 rounded-full text-xs font-semibold whitespace-nowrap transition ${
+            active ? 'bg-burgundy text-ivory shadow-xs' : 'bg-white/95 text-burgundy/75 border border-burgundy/15'
+          }">${c}</button>`;
+      }).join('');
+    }
+
+    function getStatusBadgeClass(status) {
+      if (status === 'Sold Out') return 'bg-red-100 text-red-700';
+      if (status === 'Made to Order') return 'bg-amber-100 text-amber-800';
+      return 'bg-emerald-100 text-emerald-800';
+    }
+
+    function renderProducts() {
+      const grid = document.getElementById('productGrid');
+      const filtered = getAllProducts().filter(p => {
+        const matchCat = state.activeCategory === 'All' || p.category === state.activeCategory;
+        const q = state.searchQuery.toLowerCase();
+        const matchSearch = !q || p.name.toLowerCase().includes(q) || p.id.toLowerCase().includes(q) || p.category.toLowerCase().includes(q);
+        return matchCat && matchSearch;
+      });
+
+      grid.innerHTML = filtered.map(p => {
+        const status = getProductStatus(p);
+        const range = calculatePriceRange(p);
+        const saved = state.shortlist.includes(p.id);
+        return `
+          <div class="glass-card rounded-2xl overflow-hidden border border-burgundy/10 card-shadow flex flex-col">
+            <div class="relative cursor-pointer" onclick="openDetailModal('${p.id}')">
+              <img src="${p.image}" alt="${p.name}" class="w-full h-36 object-cover bg-champagne" loading="lazy" />
+              <span class="absolute top-2 left-2 px-2 py-0.5 rounded-md text-[9px] font-bold ${getStatusBadgeClass(status)}">
+                ${status}
+              </span>
+              <span class="absolute bottom-2 left-2 px-2 py-0.5 rounded-md bg-black/65 text-white text-[9px] font-semibold">
+                ${p.weight.toFixed(2)} g
+              </span>
+              <button onclick="event.stopPropagation(); toggleShortlist('${p.id}')"
+                class="absolute top-2 right-2 w-7 h-7 rounded-full bg-white/90 text-burgundy text-xs flex items-center justify-center shadow-xs">
+                ${saved ? '♥' : '♡'}
+              </button>
+            </div>
+            <div class="p-3 flex-1 flex flex-col justify-between cursor-pointer" onclick="openDetailModal('${p.id}')">
+              <div>
+                <p class="text-[10px] font-bold text-gold uppercase">${p.id}</p>
+                <h3 class="font-serif text-base font-bold text-burgundy leading-snug mt-0.5">${p.name}</h3>
+              </div>
+              <div class="mt-2 pt-2 border-t border-burgundy/10">
+                <p class="text-[9px] text-burgundy/55">Approximate Price</p>
+                <p class="text-xs font-bold text-burgundy leading-tight mt-0.5">${formatPriceDisplay(range)}</p>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function renderShortlist() {
+      document.getElementById('shortlistCount').textContent = state.shortlist.length;
+      const container = document.getElementById('shortlistContainer');
+      const items = getAllProducts().filter(p => state.shortlist.includes(p.id));
+      if (!items.length) {
+        container.innerHTML = `<div class="p-6 text-center glass-card rounded-2xl border border-burgundy/10 text-xs text-burgundy/65">
+          Tap ♥ on any ornament to save it here for quick comparison or WhatsApp inquiry.
+        </div>`;
+        return;
+      }
+      container.innerHTML = items.map(p => {
+        const range = calculatePriceRange(p);
+        return `
+          <div class="p-3 glass-card rounded-2xl border border-burgundy/10 flex items-center justify-between gap-3">
+            <img src="${p.image}" class="w-14 h-14 rounded-xl object-cover" />
+            <div class="flex-1">
+              <p class="text-[10px] font-bold text-gold">${p.id} • ${getProductStatus(p)}</p>
+              <h4 class="font-serif text-base font-bold text-burgundy">${p.name}</h4>
+              <p class="text-xs font-bold text-burgundy">${formatPriceDisplay(range)}</p>
+            </div>
+            <button onclick="toggleShortlist('${p.id}')" class="text-xs text-red-600 font-semibold px-2">Remove</button>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function renderAll() {
+      renderRates();
+      renderCategories();
+      renderProducts();
+      renderShortlist();
+    }
+
+    function filterCategory(cat) {
+      state.activeCategory = cat;
+      renderCategories();
+      renderProducts();
+    }
+
+    function toggleShortlist(id) {
+      if (state.shortlist.includes(id)) {
+        state.shortlist = state.shortlist.filter(x => x !== id);
+      } else {
+        state.shortlist.push(id);
+      }
+      localStorage.setItem('nj_shortlist', JSON.stringify(state.shortlist));
+      renderProducts();
+      renderShortlist();
+    }
+
+    function shareShortlistWhatsApp() {
+      const items = getAllProducts().filter(p => state.shortlist.includes(p.id));
+      if (!items.length) return alert('Your shortlist is empty.');
+      const lines = items.map(p => {
+        const range = calculatePriceRange(p);
+        return `• ${p.name} (${p.id}, ${p.weight}g) - Approx. ${formatPriceDisplay(range)}`;
+      }).join('\n');
+      openWhatsAppGeneral(`Hello Nakshatra Jewellers, I'm interested in these shortlisted designs:\n${lines}`);
+    }
+
+    function switchTab(tab) {
+      ['catalogue', 'rates', 'shortlist', 'showroom'].forEach(t => {
+        document.getElementById(`tab-${t}`).classList.toggle('hidden', t !== tab);
+        const nav = document.getElementById(`nav-${t}`);
+        nav.classList.toggle('text-burgundy', t === tab);
+        nav.classList.toggle('text-burgundy/45', t !== tab);
+      });
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function openDetailModal(id) {
+      const p = getAllProducts().find(x => x.id === id);
+      if (!p) return;
+      const status = getProductStatus(p);
+      const range = calculatePriceRange(p);
+      const activeRate10g = getMetalRatePer10g(p.metal);
+
+      document.getElementById('modalCode').textContent = `${p.id} • ${p.category}`;
+      document.getElementById('modalImg').src = p.image;
+      document.getElementById('modalTitle').textContent = p.name;
+
+      const badge = document.getElementById('modalStockBadge');
+      badge.textContent = status;
+      badge.className = `px-2.5 py-1 rounded-full text-[10px] font-bold shrink-0 ${getStatusBadgeClass(status)}`;
+
+      document.getElementById('modalWeight').textContent = `${p.weight.toFixed(2)} g`;
+      document.getElementById('modalRate').textContent = `${formatINR(activeRate10g)} /10g`;
+      document.getElementById('modalPriceRange').textContent = formatPriceDisplay(range);
+
+      document.getElementById('modalShortlistBtn').onclick = () => toggleShortlist(p.id);
+      document.getElementById('modalWhatsappBtn').onclick = () => {
+        openWhatsAppGeneral(`Hello Nakshatra Jewellers, I would like to inquire about:\n• Design: ${p.name} (${p.id})\n• Weight: ${p.weight.toFixed(2)}g\n• Rate: ${formatINR(activeRate10g)} /10g\n• Status: ${status}\n• Approximate Price: ${formatPriceDisplay(range)}`);
+      };
+      document.getElementById('detailModal').classList.remove('hidden');
+    }
+
+    function closeDetailModal() {
+      document.getElementById('detailModal').classList.add('hidden');
+    }
+
+    function openWhatsAppGeneral(msg) {
+      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`, '_blank');
+    }
+
+    let tapCount = 0;
+    let tapTimer = null;
+    document.getElementById('brandLogoBtn').addEventListener('click', () => {
+      tapCount++;
+      clearTimeout(tapTimer);
+      tapTimer = setTimeout(() => { tapCount = 0; }, 1800);
+      if (tapCount >= 5) {
+        tapCount = 0;
+        document.getElementById('pinInput').value = '';
+        document.getElementById('pinError').classList.add('hidden');
+        document.getElementById('pinModal').classList.remove('hidden');
+      }
+    });
+
+    function closePinModal() {
+      document.getElementById('pinModal').classList.add('hidden');
+    }
+
+    function verifyPin() {
+      if (document.getElementById('pinInput').value === OWNER_PIN) {
+        closePinModal();
+        openOwnerModal();
+      } else {
+        document.getElementById('pinError').classList.remove('hidden');
+      }
+    }
+
+    function renderOwnerStockList() {
+      const stockContainer = document.getElementById('ownerStockList');
+      stockContainer.innerHTML = getAllProducts().map(p => {
+        const cur = getProductStatus(p);
+        return `
+          <div class="flex items-center justify-between gap-2 p-2.5 rounded-xl bg-ivory border border-burgundy/10 text-xs">
+            <div class="min-w-0 flex-1">
+              <p class="font-bold text-burgundy truncate">${p.id} • ${p.name}</p>
+              <p class="text-[10px] text-burgundy/60">${p.weight.toFixed(2)}g • ${p.category}</p>
+            </div>
+            <select id="stock-select-${p.id}" class="px-2 py-1.5 rounded-lg bg-white border border-burgundy/20 text-[11px] font-semibold text-burgundy shrink-0">
+              <option value="Ready in Showroom" ${cur === 'Ready in Showroom' ? 'selected' : ''}>Ready in Showroom</option>
+              <option value="Made to Order" ${cur === 'Made to Order' ? 'selected' : ''}>Made to Order</option>
+              <option value="Sold Out" ${cur === 'Sold Out' ? 'selected' : ''}>Sold Out</option>
+            </select>
+            <button type="button" onclick="removeOrnament('${p.id}')" title="Remove item"
+              class="px-2 py-1.5 rounded-lg bg-red-50 text-red-600 text-[11px] font-bold shrink-0">✕</button>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function openOwnerModal() {
+      document.getElementById('ownerGold24Input').value = state.gold24_10g;
+      document.getElementById('ownerGold22Input').value = state.gold22_10g;
+      document.getElementById('ownerSilver999Input').value = state.silver999_10g;
+      document.getElementById('ownerSilver925Input').value = state.silver925_10g;
+      document.getElementById('syncStatusMsg').classList.add('hidden');
+      renderOwnerStockList();
+      document.getElementById('ownerModal').classList.remove('hidden');
+    }
+
+    function closeOwnerModal() {
+      document.getElementById('ownerModal').classList.add('hidden');
+    }
+
+    document.getElementById('searchInput').addEventListener('input', (e) => {
+      state.searchQuery = e.target.value;
+      renderProducts();
+    });
+
+    renderAll();
+    loadLivePublicData();
+  </script>
+</body>
+</html>

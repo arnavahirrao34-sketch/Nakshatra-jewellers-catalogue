@@ -537,8 +537,9 @@
     const WHATSAPP_NUMBER = '917020140155';
     const OWNER_PIN = '230104';
 
-    // Public Cloud Sync Endpoint (requires HTTPS hosting like GitHub Pages — blocked in offline content:// file viewer)
-    const CLOUD_SYNC_URL = 'https://jsonblob.com/api/jsonBlob/0193a8e4-7b2c-7d10-9f4e-8c1a2b3d4e5f';
+    // Public Cloud Sync via JSONBlob (auto-creates a live public blob ID on first publish if none exists yet)
+    const JSONBLOB_API = 'https://jsonblob.com/api/jsonBlob';
+    let activeBlobUrl = localStorage.getItem('nj_public_blob_url') || 'https://jsonblob.com/api/jsonBlob/0193a8e4-7b2c-7d10-9f4e-8c1a2b3d4e5f';
 
     const DEFAULT_PRODUCTS = [
       {
@@ -759,7 +760,7 @@
     async function loadLivePublicData() {
       if (window.location.protocol === 'content:' || window.location.protocol === 'file:') return;
       try {
-        const res = await fetch(`${CLOUD_SYNC_URL}?t=${Date.now()}`, {
+        const res = await fetch(`${activeBlobUrl}?t=${Date.now()}`, {
           method: 'GET',
           headers: { 'Accept': 'application/json' },
           cache: 'no-store'
@@ -860,7 +861,7 @@
       }
 
       try {
-        const res = await fetch(CLOUD_SYNC_URL, {
+        let res = await fetch(activeBlobUrl, {
           method: 'PUT',
           headers: {
             'Content-Type': 'application/json',
@@ -868,6 +869,26 @@
           },
           body: finalBody
         });
+
+        // If blob ID wasn't initialized yet (404), create a new live public blob automatically via POST
+        if (res.status === 404) {
+          const createRes = await fetch(JSONBLOB_API, {
+            method: 'POST',
+            headers: {
+              'Content-Type': 'application/json',
+              'Accept': 'application/json'
+            },
+            body: finalBody
+          });
+          if (createRes.ok) {
+            const loc = createRes.headers.get('Location') || createRes.headers.get('X-Jsonblob');
+            if (loc) {
+              activeBlobUrl = loc.startsWith('http') ? loc : `https://jsonblob.com/api/jsonBlob/${loc}`;
+              localStorage.setItem('nj_public_blob_url', activeBlobUrl);
+            }
+            res = createRes;
+          }
+        }
 
         if (res.ok) {
           statusMsg.classList.add('text-emerald-700');
